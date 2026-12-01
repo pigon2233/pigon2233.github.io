@@ -1,0 +1,60 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#f7f5ef;color:#293b32;font-family:"Noto Sans CJK TC","Microsoft JhengHei",sans-serif;font-size:18px;line-height:1.95}
+button,input,select{font:inherit;color:inherit;border:1px solid #bfcbbb;border-radius:7px;background:#fffefa}
+button{padding:8px 13px;cursor:pointer}button:hover{background:#edf2e8}button.active{background:#2d543c;color:#fff;border-color:#2d543c}
+a{color:#286747;overflow-wrap:anywhere}
+.topnav{position:sticky;top:0;z-index:20;background:#eaf0e5;border-bottom:1px solid #d1dccb;padding:12px 28px 14px}
+.topnav .row{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap;max-width:1180px;margin:0 auto}
+.topnav .brand{min-width:10em}
+.topnav .kicker{font-size:12px;letter-spacing:.11em;color:#65795e;margin:0 0 2px}
+.topnav .brand strong{display:block;font-size:18px;color:#244c34;font-weight:700;line-height:1.4}
+.topnav .groups{flex:1;display:flex;flex-direction:column;gap:7px}
+.topnav .group{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.topnav .glabel{font-size:12px;color:#65765e;margin-right:4px;min-width:3.2em}
+.topnav a{font-size:13px;text-decoration:none;border:1px solid #ced9c6;border-radius:20px;padding:4px 11px;background:#fffefa;color:#286747}
+.topnav a:hover{background:#e5eeda}
+.topnav a.current{background:#2d543c;color:#fff;border-color:#2d543c}
+.topnav .ext{margin-left:auto}
+main{padding:28px 48px 72px;max-width:1180px;margin:0 auto}
+header{border-bottom:1px solid #d4ddcc;padding-bottom:16px;margin-bottom:24px}
+header h1{font-size:28px;line-height:1.5;margin:8px 0 10px}
+.kicker{font-size:13px;letter-spacing:.11em;color:#65795e}
+.status{font-size:13px;color:#6f8067}
+.page h2{font-size:27px;color:#244c34;line-height:1.6;margin:40px 0 18px;padding-top:8px}
+.page h3{font-size:21px;line-height:1.7;border-left:4px solid #91a577;padding-left:13px;margin:32px 0 16px}
+.page p{margin:16px 0 22px}.page strong{color:#2c6340}
+.page table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.8;margin:20px 0;background:#fffefa}
+.page th{background:#e6eddd;text-align:left}
+.page th,.page td{padding:10px 12px;border:1px solid #d2dcc9;vertical-align:top}
+.page ul,.page ol{padding-left:26px}.page li{margin:10px 0}
+.sectionnav{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 22px}
+.sectionnav a{font-size:13px;text-decoration:none;border:1px solid #ced9c6;border-radius:20px;padding:4px 11px;background:#fffefa}
+.sectionnav a:hover{background:#e5eeda}
+.tag{display:inline-block;font-size:12px;line-height:1;border-radius:10px;padding:3px 7px;margin:0 3px 2px 0;white-space:nowrap}
+.tag-f{background:#dce8d4;color:#244c34}.tag-l{background:#efe3c8;color:#5a4316}.tag-v{background:#d9e6ef;color:#1d3d55}
+.callout{background:#eef3e9;border-left:3px solid #9aaf83;padding:12px 18px;margin:20px 0}
+.filter{width:100%;max-width:420px;padding:8px 10px;font-size:16px;margin:8px 0 16px}
+.barwrap{margin:8px 0 18px}.barrow{display:grid;grid-template-columns:7.5em 1fr;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.track{background:#e6eddd;border-radius:4px;height:16px;overflow:hidden;display:flex}
+.seg{height:100%}.seg-f{background:#2d543c}.seg-l{background:#91a577}.seg-v{background:#6a8ea3}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin:4px 0 14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:8px 0 28px}
+a.card, .card{display:flex;flex-direction:column;gap:6px;padding:18px 20px;background:#fffefa;border:1px solid #d2dcc9;border-radius:12px;text-decoration:none;color:inherit}
+a.card:hover{background:#eef3e9;border-color:#91a577}
+.card .ck{font-size:12px;letter-spacing:.08em;color:#65795e}
+.card h3{margin:0;font-size:20px;color:#244c34;border:0;padding:0}
+.card p{margin:0;font-size:15px;color:#3d4f42}
+footer.site{margin-top:40px;padding-top:16px;border-top:1px solid #d4ddcc;font-size:14px;color:#65765e}
+@media(max-width:900px){
+.topnav{padding:10px 16px}main{padding:20px 16px 56px}
+body{font-size:17px}.page h2{font-size:24px}.page h3{font-size:20px}
+.page table{display:block;overflow-x:auto;font-size:14px}.page th,.page td{min-width:110px;padding:10px}
+header h1{font-size:24px}.cards{grid-template-columns:1fr}
+.topnav .ext{margin-left:0}
+}
+@media print{
+.topnav,.filter,.sectionnav{display:none!important}
+main{padding:0;max-width:none}body{background:#fff;color:#111;font-size:11pt}
+.page table{display:table;font-size:9pt}a.card{break-inside:avoid}
+}
