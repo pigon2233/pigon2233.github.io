@@ -1,1 +1,299 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=參考解答/園藝考古題_逐題教學詳解.html"><title>園藝考古題詳解</title><p><a href="參考解答/園藝考古題_逐題教學詳解.html">開啟 391 題逐題教學詳解</a></p></html>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jason / pigon2233</title>
+  <meta name="description" content="個人學習與專案彙整">
+  <style>
+    /* 配色沿用園藝內頁：#91a577、#2d543c、#f7f5ef、Noto Sans CJK TC，改為深色森林底 */
+    :root {
+      --bg: #121814;
+      --bg-soft: #171e19;
+      --card: #1c241e;
+      --card-hover: #232c25;
+      --line: #2e3c32;
+      --line-hover: #6f8a62;
+      --text: #eef2ea;
+      --muted: #9aa894;
+      --kicker: #8fa37f;
+      --accent: #91a577;
+      --accent-2: #c5d6b4;
+      --cream: #f7f5ef;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      font-family: "Noto Sans CJK TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      background:
+        radial-gradient(900px 480px at 50% -8%, #1c2a20 0%, var(--bg) 58%);
+    }
+    a { color: var(--accent-2); }
+    a:hover { color: var(--cream); }
+
+    .wrap {
+      width: min(960px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 72px 0 80px;
+    }
+
+    .hero { margin-bottom: 64px; }
+    .hero .kicker {
+      margin: 0 0 10px;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      color: var(--kicker);
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(36px, 6vw, 52px);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: 0.01em;
+      color: var(--cream);
+    }
+    .hero .slash {
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .hero .tagline {
+      margin: 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .section { margin-bottom: 56px; }
+    .section-title {
+      margin: 0 0 18px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--kicker);
+      text-transform: none;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    /* 可點擊的入口卡片 */
+    a.card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 22px 22px 20px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color .15s ease, background .15s ease, transform .15s ease;
+    }
+    a.card:hover,
+    a.card:focus-visible {
+      background: var(--card-hover);
+      border-color: var(--line-hover);
+      transform: translateY(-2px);
+      color: inherit;
+      outline: none;
+    }
+
+    /* 內含列表、不必整張點擊的卡片（例如 PDF 一覽） */
+    .card-static {
+      padding: 22px 22px 20px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+    .span-2 { grid-column: 1 / -1; }
+
+    .card-kicker {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: var(--kicker);
+    }
+    .card-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 650;
+      line-height: 1.4;
+      color: var(--cream);
+    }
+    .card-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.75;
+      flex: 1;
+    }
+    .card-go {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--accent);
+    }
+    a.card:hover .card-go { color: var(--accent-2); }
+
+    .pdf-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      font-size: 14px;
+    }
+    .pdf-table th,
+    .pdf-table td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: middle;
+    }
+    .pdf-table th {
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+    }
+    .pdf-table td:first-child { color: var(--cream); white-space: nowrap; }
+    .pdf-table a {
+      color: var(--accent-2);
+      text-decoration: none;
+      margin-right: 4px;
+    }
+    .pdf-table a:hover { text-decoration: underline; color: var(--cream); }
+    .pdf-empty { color: var(--muted); }
+
+    footer.site {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    footer.site a { color: var(--muted); text-decoration: none; }
+    footer.site a:hover { color: var(--cream); }
+
+    @media (max-width: 700px) {
+      .wrap { width: calc(100% - 32px); padding: 48px 0 64px; }
+      .card-grid { grid-template-columns: 1fr; }
+      .hero { margin-bottom: 44px; }
+      .pdf-table { font-size: 13px; }
+      .pdf-table th, .pdf-table td { padding: 8px 6px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <p class="kicker">GITHUB PAGES</p>
+      <h1>Jason <span class="slash">/</span> pigon2233</h1>
+      <p class="tagline">個人學習與專案彙整</p>
+    </header>
+
+    <!-- ========== 一個分類區塊 ==========
+         之後若要新增其他分類（課程筆記、程式專案等）：
+         複製整段 <section class="section"> ... </section>，
+         改 section-title 的標題即可。
+    ======================================== -->
+    <section class="section" aria-labelledby="sec-horticulture">
+      <h2 id="sec-horticulture" class="section-title">園藝</h2>
+      <div class="card-grid">
+
+        <!-- ===== 複製下面這整塊 <a class="card"> ... </a>，
+             改 href、card-kicker、card-title、card-desc，
+             就能新增一個入口。貼在這個 card-grid 裡面即可。 ===== -->
+        <a class="card" href="參考解答/園藝考古題_逐題教學詳解.html">
+          <div class="card-kicker">考古題</div>
+          <h3 class="card-title">逐題教學詳解</h3>
+          <p class="card-desc">56 份試卷、391 道大題。可依科目與年度瀏覽、搜尋與列印。</p>
+          <span class="card-go">開啟詳解 →</span>
+        </a>
+        <!-- ===== 複製結束 ===== -->
+
+        <a class="card" href="參考解答/三科複習比較.html">
+          <div class="card-kicker">考前整理</div>
+          <h3 class="card-title">三科複習比較與必背總整理</h3>
+          <p class="card-desc">果樹、花卉、蔬菜對照；學名、名詞、介質與數值一次整理。</p>
+          <span class="card-go">開啟整理 →</span>
+        </a>
+
+        <!-- 內含多個連結的卡片：不要改成外層 <a>，以免包住裡面的 PDF 連結 -->
+        <article class="card-static span-2">
+          <div class="card-kicker">原卷</div>
+          <h3 class="card-title">各年度試卷 PDF</h3>
+          <p class="card-desc">111–115 年原卷，按科目排列。115 年資料夾中的 A115 與花卉學 B115 為同一份檔案，故果樹學 115 年不重複列出。</p>
+          <table class="pdf-table">
+            <thead>
+              <tr>
+                <th>科目</th>
+                <th>111</th>
+                <th>112</th>
+                <th>113</th>
+                <th>114</th>
+                <th>115</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>果樹學</td>
+                <td><a href="A111.pdf">A111</a></td>
+                <td><a href="A112.pdf">A112</a></td>
+                <td><a href="A113.pdf">A113</a></td>
+                <td><a href="A114.pdf">A114</a></td>
+                <td><span class="pdf-empty">—</span></td>
+              </tr>
+              <tr>
+                <td>花卉學</td>
+                <td><a href="B111.pdf">B111</a></td>
+                <td><a href="B112.pdf">B112</a></td>
+                <td><a href="B113.pdf">B113</a></td>
+                <td><a href="B114.pdf">B114</a></td>
+                <td><a href="B115.pdf">B115</a></td>
+              </tr>
+              <tr>
+                <td>蔬菜學</td>
+                <td><a href="C111.pdf">C111</a></td>
+                <td><a href="C112.pdf">C112</a></td>
+                <td><a href="C113.pdf">C113</a></td>
+                <td><a href="C114.pdf">C114</a></td>
+                <td><a href="C115.pdf">C115</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+      </div>
+    </section>
+
+    <!--
+      其他分類範本（需要時解除註解，或直接複製上面的 section）：
+
+      <section class="section" aria-labelledby="sec-new">
+        <h2 id="sec-new" class="section-title">分類名稱</h2>
+        <div class="card-grid">
+          <a class="card" href="路徑或網址">
+            <div class="card-kicker">小標</div>
+            <h3 class="card-title">標題</h3>
+            <p class="card-desc">一兩句說明。</p>
+            <span class="card-go">開啟 →</span>
+          </a>
+        </div>
+      </section>
+    -->
+
+    <footer class="site">
+      <span>pigon2233.github.io</span>
+      <a href="https://github.com/pigon2233">GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
