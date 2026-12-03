@@ -7,62 +7,61 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="topnav" aria-label="複習分頁導覽">
-<div class="row">
-<div class="brand">
-<div class="kicker">果樹・花卉・蔬菜</div>
-<strong>三科複習比較</strong>
-</div>
-<div class="groups"><div class="group"><span class="glabel">主頁</span><a href="index.html">總覽</a><a href="果樹學.html">果樹學</a><a href="花卉學.html">花卉學</a><a href="蔬菜學.html">蔬菜學</a></div><div class="group"><span class="glabel">必背</span><a href="學名與分類.html" class="current">學名與分類</a><a href="形態與構造.html">形態與構造</a><a href="專有名詞.html">專有名詞</a><a href="介質與繁殖.html">介質與繁殖</a><a href="生理與栽培數值.html">生理與栽培數值</a></div></div>
-<div class="ext"><a href="../園藝考古題_逐題教學詳解.html">← 逐題教學詳解</a></div>
-</div>
-</nav>
+<nav class="topnav" aria-label="複習分頁導覽"><div class="row"><div class="brand"><div class="kicker">果樹・花卉・蔬菜</div><strong>三科複習比較</strong></div><div class="groups"><div class="group"><span class="glabel">主頁</span><a href="index.html">總覽</a><a href="果樹學.html">果樹學</a><a href="花卉學.html">花卉學</a><a href="蔬菜學.html">蔬菜學</a></div><div class="group"><span class="glabel">必背</span><a href="學名與分類.html" class=current>學名與分類</a><a href="形態與構造.html">形態與構造</a><a href="專有名詞.html">專有名詞</a><a href="介質與繁殖.html">介質與繁殖</a><a href="生理與栽培數值.html">生理與栽培數值</a></div><div class="group"><span class="glabel">題庫</span><a href="果樹學題庫_111-115.html">果樹 111–115</a><a href="果樹學題庫_100-106.html">果樹 100–106</a><a href="果樹學題庫_93-99.html">果樹 93–99</a><a href="花卉學題庫_111-115.html">花卉 111–115</a><a href="花卉學題庫_100-106.html">花卉 100–106</a><a href="花卉學題庫_93-99.html">花卉 93–99</a><a href="蔬菜學題庫_111-115.html">蔬菜 111–115</a><a href="蔬菜學題庫_100-106.html">蔬菜 100–106</a><a href="蔬菜學題庫_93-99.html">蔬菜 93–99</a><a href="園藝植物學題庫.html">園藝植物學</a><a href="題目總索引.html">題目總索引</a></div></div><div class="ext"><a href="../園藝考古題_逐題教學詳解.html">← 逐題教學詳解</a></div></div></nav>
 <main>
 <header>
 <div class="kicker">必背總整理</div>
 <h1>學名、科名與分類</h1>
 </header>
+<nav class="toc" aria-label="本頁目錄"><details open><summary>本頁目錄（5 節）</summary><ul><li class="l2"><a href="#s1">學名核對（GBIF Backbone Taxonomy）</a></li><li class="l2"><a href="#names">學名、科名與分類</a></li><li class="l3"><a href="#s2">網站有中英與科名、未寫完整雙名法者</a></li><li class="l3"><a href="#s3">Cole crops 變種（蔬 99-三）</a></li><li class="l3"><a href="#s4">蘭花生態、莖性與固碳型</a></li></ul></details></nav>
 <div class="page">
 
-<p><label for="qfilter">搜尋本頁表格（中英、學名、數值皆可）：</label><br>
+<section id="gbif">
+<h2 id="s1">學名核對（GBIF Backbone Taxonomy）</h2>
+<p>本表以 GBIF Backbone Taxonomy（<a href="https://www.gbif.org/">gbif.org</a>，species/match API，查詢日 2026-12-03）核對網站解答出現的每一個學名。<strong>結果與網站寫法不同者已標註</strong>。POWO、IPNI 線上查詢因防機器人驗證無法自動查詢，未使用，建議考前人工複核。<strong>考試仍以試題與課本通用寫法為準</strong>；本表是查證資訊，不是要改答案。</p>
+<table class="glossary">
+<thead><tr><th>網站寫法</th><th>GBIF 狀態</th><th>GBIF 接受名（含命名者）</th><th>GBIF 科</th><th>備註</th></tr></thead>
+<tbody><tr><td><em>Lactuca sativa</em></td><td>接受名</td><td><em>Lactuca sativa L.</em></td><td>Asteraceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Citrullus lanatus</em></td><td>接受名</td><td><em>Citrullus lanatus (Thunb.) Matsum. &amp; Nakai</em></td><td>Cucurbitaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Allium cepa</em></td><td>接受名</td><td><em>Allium cepa L.</em></td><td>Amaryllidaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Solanum lycopersicum</em></td><td>接受名</td><td><em>Solanum lycopersicum L.</em></td><td>Solanaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Brassica oleracea var. capitata</em></td><td>異名（指向接受名）</td><td><em>Brassica oleracea L.</em></td><td>Brassicaceae</td><td>園藝上為甘藍的變種／栽培群（Capitata Group）；GBIF 將變種併入 Brassica oleracea。考試可寫 var. capitata（網站解答寫法）。</td></tr><tr><td><em>Brassica oleracea</em></td><td>接受名</td><td><em>Brassica oleracea L.</em></td><td>Brassicaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Raphanus sativus</em></td><td>接受名</td><td><em>Raphanus sativus L.</em></td><td>Brassicaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Allium fistulosum</em></td><td>接受名</td><td><em>Allium fistulosum L.</em></td><td>Amaryllidaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Cucumis sativus</em></td><td>接受名</td><td><em>Cucumis sativus L.</em></td><td>Cucurbitaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Solanum melongena</em></td><td>接受名</td><td><em>Solanum melongena L.</em></td><td>Solanaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Brassica juncea</em></td><td>接受名</td><td><em>Brassica juncea (L.) Czern.</em></td><td>Brassicaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Phaseolus vulgaris</em></td><td>接受名</td><td><em>Phaseolus vulgaris L.</em></td><td>Fabaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Coriandrum sativum</em></td><td>接受名</td><td><em>Coriandrum sativum L.</em></td><td>Apiaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Solanum tuberosum</em></td><td>接受名</td><td><em>Solanum tuberosum L.</em></td><td>Solanaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Momordica charantia</em></td><td>接受名</td><td><em>Momordica charantia L.</em></td><td>Cucurbitaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Pisum sativum</em></td><td>異名（指向接受名）</td><td><em>Lathyrus oleraceus Lam.</em></td><td>Fabaceae</td><td>GBIF Backbone 將 Pisum sativum 併入 Lathyrus oleraceus（近年分類處理）。本站試題解答用 Pisum sativum；考試建議仍以 Pisum sativum 作答並可括註新名。</td></tr><tr><td><em>Zingiber officinale</em></td><td>接受名</td><td><em>Zingiber officinale Roscoe</em></td><td>Zingiberaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Cucumis melo</em></td><td>接受名</td><td><em>Cucumis melo L.</em></td><td>Cucurbitaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Rhododendron simsii</em></td><td>接受名</td><td><em>Rhododendron simsii Planch.</em></td><td>Ericaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Camellia japonica</em></td><td>接受名</td><td><em>Camellia japonica L.</em></td><td>Theaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Hydrangea macrophylla</em></td><td>接受名</td><td><em>Hydrangea macrophylla (Thunb.) Ser.</em></td><td>Hydrangeaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Cymbidium sinense</em></td><td>接受名</td><td><em>Cymbidium sinense (Andrews) Willd.</em></td><td>Orchidaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Cymbidium ensifolium</em></td><td>接受名</td><td><em>Cymbidium ensifolium (L.) Sw.</em></td><td>Orchidaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Cymbidium floribundum</em></td><td>接受名</td><td><em>Cymbidium floribundum Lindl.</em></td><td>Orchidaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Phalaenopsis aphrodite</em></td><td>接受名</td><td><em>Phalaenopsis aphrodite Rchb.f.</em></td><td>Orchidaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Phalaenopsis aphrodite subsp. formosana</em></td><td>接受名</td><td><em>Phalaenopsis aphrodite subsp. formosana Christenson</em></td><td>Orchidaceae</td><td>GBIF 為接受名（亞種）；臺灣分類常處理為 P. aphrodite subsp. formosana（網站 <a class="qref" href="花卉學題庫_93-99.html#花卉學-96-二" title="國立中興大學 96 學年度 花卉學 第二題">花96-二</a>、<a class="qref" href="花卉學題庫_111-115.html#花卉學-115-二" title="國立中興大學 115 學年度 花卉學 第二題">花115-二</a>）。</td></tr><tr><td><em>Phalaenopsis equestris</em></td><td>接受名</td><td><em>Phalaenopsis equestris (Schauer) Rchb.f.</em></td><td>Orchidaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Eustoma grandiflorum</em></td><td>異名（指向接受名）</td><td><em>Eustoma russellianum (Hook.) G.Don</em></td><td>Gentianaceae</td><td>GBIF 處理為 Eustoma russellianum 的異名。臺灣園藝與本站試題常用 Eustoma grandiflorum，作答可用原題寫法並括註新名。</td></tr><tr><td><em>Lilium formosanum</em></td><td>接受名</td><td><em>Lilium formosanum A.Wallace</em></td><td>Liliaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Lilium longiflorum</em></td><td>接受名</td><td><em>Lilium longiflorum Thunb.</em></td><td>Liliaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Lilium speciosum var. gloriosoides</em></td><td>接受名</td><td><em>Lilium speciosum var. gloriosoides Baker</em></td><td>Liliaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Rosa chinensis</em></td><td>接受名</td><td><em>Rosa chinensis Jacq.</em></td><td>Rosaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Brassica oleracea var. botrytis</em></td><td>異名（指向接受名）</td><td><em>Brassica cretica subsp. cretica</em></td><td>Brassicaceae</td><td>GBIF 對此名稱回傳 Brassica cretica subsp. cretica，與園藝慣用（B. oleracea Botrytis Group）不一致，<strong>不採用</strong>；考試以 var. botrytis 寫法。</td></tr><tr><td><em>Brassica oleracea var. italica</em></td><td>異名（指向接受名）</td><td><em>Brassica oleracea L.</em></td><td>Brassicaceae</td><td>園藝變種／栽培群；GBIF 併入 B. oleracea。</td></tr><tr><td><em>Brassica oleracea var. gongylodes</em></td><td>異名（指向接受名）</td><td><em>Brassica oleracea L.</em></td><td>Brassicaceae</td><td>園藝變種／栽培群；GBIF 併入 B. oleracea。</td></tr><tr><td><em>Brassica oleracea var. gemmifera</em></td><td>異名（指向接受名）</td><td><em>Brassica oleracea L.</em></td><td>Brassicaceae</td><td>園藝變種／栽培群；GBIF 併入 B. oleracea。</td></tr><tr><td><em>Brassica oleracea var. acephala</em></td><td>接受名</td><td><em>Brassica oleracea var. acephala Linnaeus, 1753</em></td><td>Brassicaceae</td><td>與網站寫法一致。</td></tr><tr><td><em>Brassica rapa</em></td><td>接受名</td><td><em>Brassica rapa L.</em></td><td>Brassicaceae</td><td>與網站寫法一致。</td></tr></tbody></table>
+<p class="src"><strong>參考</strong>：GBIF Secretariat. GBIF Backbone Taxonomy. https://www.gbif.org/ （API：api.gbif.org/v1/species/match，2026-12-03）。科名（如 Amaryllidaceae）依 GBIF；網站解答若寫「石蒜科（舊蔥科／百合科）」即新舊並列。</p>
+</section><p><label for="qfilter">搜尋本頁表格（中英、學名、數值皆可）：</label><br>
 <input id="qfilter" class="filter" type="search" placeholder="例如：Lactuca、Q10、蛭石、需冷量" autocomplete="off">
 <span class="status" id="qcount"></span></p>
 
 
 <p>內容只整理自本站逐題教學詳解，不另外編造學名或數值。跨科重複只列一次，並在科別欄標出。網站沒有寫出完整拉丁學名的，不自行補上。</p><h2 id="names">學名、科名與分類</h2><p>下列學名、英文名、科名與原產地都出自網站解答。96 年種植面積是當年農業統計口徑的歷史數字，考試時不可改成今日排名。</p><table class="glossary"><thead><tr><th>拉丁學名</th><th>中文</th><th>英文</th><th>科名</th><th>必背補充</th><th>科</th></tr></thead><tbody>
-<tr><td><em>Lactuca sativa</em></td><td>結球萵苣</td><td>headed lettuce／lettuce</td><td>菊科（本題未強制寫科名）</td><td>冷涼菜。種子多好光且高溫抑芽；高溫長日促抽薹。<br><span class='status'>蔬 93-一</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Citrullus lanatus</em></td><td>西瓜</td><td>watermelon</td><td>葫蘆科 Cucurbitaceae</td><td>原產非洲。暖季；種子通常不需光；成花受成熟及溫度影響，雌花比例依品種。多雌雄同株異花，主、子蔓均可著雌花，常留主蔓及強子蔓。96 年面積 14198 公頃。<br><span class='status'>蔬 93-一、97-四、101-二</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Allium cepa</em></td><td>洋蔥</td><td>onion</td><td>石蒜科 Amaryllidaceae（舊蔥科／百合科）</td><td>冷涼生長；種子多不需光；成花常需達一定大小後低溫春化，球化日長另論。單子葉。<br><span class='status'>蔬 93-一、111-二</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Solanum lycopersicum</em></td><td>番茄</td><td>tomato</td><td>茄科 Solanaceae</td><td>南美安地斯起源、墨西哥馴化。暖季；種子不需光；成花日長要求較弱，授粉結果有適溫。96 年面積 3936 公頃。<br><span class='status'>蔬 93-一、97-四</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Brassica oleracea var. capitata</em></td><td>甘藍</td><td>cabbage</td><td>十字花科 Brassicaceae</td><td>原產地中海沿岸歐洲。96 年面積 8396 公頃。屬狹義 Cole crops。<br><span class='status'>蔬 97-四、99-三</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Raphanus sativus</em></td><td>蘿蔔</td><td>radish</td><td>十字花科 Brassicaceae</td><td>地中海至西亞起源說，東亞有重要多樣化。96 年面積 3204 公頃。<br><span class='status'>蔬 97-四</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Allium fistulosum</em></td><td>青蔥</td><td>bunching onion／Welsh onion</td><td>石蒜科 Amaryllidaceae（舊蔥科／百合科）</td><td>原產東亞。96 年面積 5226 公頃。依類型播種或分株。<br><span class='status'>蔬 97-四、113-一</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Cucumis sativus</em></td><td>胡瓜／小黃瓜</td><td>cucumber</td><td>葫蘆科 Cucurbitaceae</td><td>雙子葉。<br><span class='status'>蔬 111-二</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Solanum melongena</em></td><td>茄子</td><td>eggplant</td><td>茄科 Solanaceae</td><td>雙子葉。<br><span class='status'>蔬 111-二</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Brassica juncea</em></td><td>芥菜</td><td>mustard greens</td><td>十字花科 Brassicaceae</td><td>雙子葉。<br><span class='status'>蔬 111-二</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Phaseolus vulgaris</em></td><td>菜豆</td><td>common bean</td><td>豆科 Fabaceae</td><td>雙子葉。<br><span class='status'>蔬 111-二</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Coriandrum sativum</em></td><td>芫荽／香菜</td><td>coriander／cilantro</td><td>繖形科 Apiaceae</td><td>—<br><span class='status'>蔬 113-一</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Solanum tuberosum</em></td><td>馬鈴薯</td><td>potato</td><td>茄科 Solanaceae</td><td>食用部位為地下莖塊莖。<br><span class='status'>蔬 113-一、103-五</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Momordica charantia</em></td><td>苦瓜</td><td>bitter gourd／bitter melon</td><td>葫蘆科 Cucurbitaceae</td><td>雌雄同株異花，多搭棚並整理側蔓。<br><span class='status'>蔬 101-二、113-一</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Pisum sativum</em></td><td>豌豆</td><td>pea</td><td>豆科 Fabaceae</td><td>—<br><span class='status'>蔬 113-一</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Zingiber officinale</em></td><td>薑</td><td>ginger</td><td>薑科 Zingiberaceae</td><td>食用部為根莖，屬地下莖菜。用帶健康芽的種薑切塊繁殖，切口處理後種植。耐陰是相對較低光仍能維持正碳平衡，並非不需要光。<br><span class='status'>蔬 99-一、103-五</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Cucumis melo</em></td><td>甜瓜</td><td>melon／muskmelon</td><td>葫蘆科（本題以學名為主）</td><td>有單性或雄花與兩性花同株等型，依品種在子孫蔓選節位留果。<br><span class='status'>蔬 101-二</span></td><td><span class="tag tag-v">蔬</span></td></tr>
-<tr><td><em>Rhododendron simsii</em></td><td>杜鵑</td><td>azalea</td><td>—</td><td>及園藝雜交群。喜酸。產區：北部陽明山、淡水等。<br><span class='status'>花 114-二</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Camellia japonica</em></td><td>茶花</td><td>camellia</td><td>—</td><td>喜酸。產區：北部及中部較涼產區。<br><span class='status'>花 114-二</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Hydrangea macrophylla</em></td><td>繡球花</td><td>hydrangea</td><td>—</td><td>喜酸。產區：陽明山、竹子湖及中海拔涼地。<br><span class='status'>花 114-二</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Cymbidium sinense</em></td><td>報歲蘭</td><td>—</td><td>蘭科</td><td>供香花盆栽。原生蕙蘭。地生、複莖。<br><span class='status'>花 96-二、115-二、114-四</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Cymbidium ensifolium</em></td><td>四季蘭</td><td>—</td><td>蘭科</td><td>供香花與多季開花。原生蕙蘭。<br><span class='status'>花 96-二、115-二</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Cymbidium floribundum</em></td><td>金稜邊</td><td>—</td><td>蘭科</td><td>供小型多花育種。原生蕙蘭。<br><span class='status'>花 96-二、115-二</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Phalaenopsis aphrodite（臺灣常作 subsp. formosana）</em></td><td>臺灣白花蝴蝶蘭</td><td>—</td><td>蘭科</td><td>供大白花親本。附生、單莖。商業材料須用合法種源及人工繁殖，不可取野生母株。<br><span class='status'>花 96-二、115-二</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Phalaenopsis equestris</em></td><td>姬蝴蝶蘭</td><td>—</td><td>蘭科</td><td>供多花小型育種。<br><span class='status'>花 96-二、115-二</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Eustoma grandiflorum</em></td><td>洋桔梗</td><td>lisianthus 等（題為學名）</td><td>—</td><td>1968 年首次引入臺灣。經濟量繁以播種為主。2008 年輸日 260 萬枝，約占日本進口 320 萬枝的 81%（歷史數字）。<br><span class='status'>花 101-一、101-八</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Lilium formosanum</em></td><td>臺灣百合</td><td>—</td><td>百合科</td><td>分布海岸至高山。具早熟與適應性，可作新鐵砲雜交、切花、盆花及復育。<br><span class='status'>花 97-四</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Lilium longiflorum</em></td><td>鐵砲百合</td><td>—</td><td>百合科</td><td>臺灣東北、東部沿海及離島。供大白花與種球育種。<br><span class='status'>花 97-四</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Lilium speciosum var. gloriosoides</em></td><td>艷紅鹿子百合</td><td>—</td><td>百合科</td><td>北部山區。具花形花色育種與保育價值，商業利用須合法繁殖、不可野採。<br><span class='status'>花 97-四</span></td><td><span class="tag tag-l">花</span></td></tr>
-<tr><td><em>Rosa chinensis</em></td><td>中國薔薇（物種例）</td><td>—</td><td>薔薇科（本題以物種層級為主）</td><td>用來對照 species；栽培品種寫法如 Rosa ‘Peace’。<br><span class='status'>花 103-六</span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Lactuca sativa</em></td><td>結球萵苣</td><td>headed lettuce／lettuce</td><td>菊科（本題未強制寫科名）</td><td>冷涼菜。種子多好光且高溫抑芽；高溫長日促抽薹。<br><span class='status'><a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-93-一" title="國立中興大學 93 學年度 蔬菜學 第一題">蔬 93-一</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Citrullus lanatus</em></td><td>西瓜</td><td>watermelon</td><td>葫蘆科 Cucurbitaceae</td><td>原產非洲。暖季；種子通常不需光；成花受成熟及溫度影響，雌花比例依品種。多雌雄同株異花，主、子蔓均可著雌花，常留主蔓及強子蔓。96 年面積 14198 公頃。<br><span class='status'><a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-93-一" title="國立中興大學 93 學年度 蔬菜學 第一題">蔬 93-一</a>、<a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-97-四" title="國立中興大學 97 學年度 蔬菜學 第四題">97-四</a>、<a class="qref" href="蔬菜學題庫_100-106.html#蔬菜學-101-二" title="國立中興大學 101 學年度 蔬菜學 第二題">101-二</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Allium cepa</em></td><td>洋蔥</td><td>onion</td><td>石蒜科 Amaryllidaceae（舊蔥科／百合科）</td><td>冷涼生長；種子多不需光；成花常需達一定大小後低溫春化，球化日長另論。單子葉。<br><span class='status'><a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-93-一" title="國立中興大學 93 學年度 蔬菜學 第一題">蔬 93-一</a>、<a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-111-二" title="國立中興大學 111 學年度 蔬菜學 第二題">111-二</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Solanum lycopersicum</em></td><td>番茄</td><td>tomato</td><td>茄科 Solanaceae</td><td>南美安地斯起源、墨西哥馴化。暖季；種子不需光；成花日長要求較弱，授粉結果有適溫。96 年面積 3936 公頃。<br><span class='status'><a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-93-一" title="國立中興大學 93 學年度 蔬菜學 第一題">蔬 93-一</a>、<a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-97-四" title="國立中興大學 97 學年度 蔬菜學 第四題">97-四</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Brassica oleracea var. capitata</em></td><td>甘藍</td><td>cabbage</td><td>十字花科 Brassicaceae</td><td>原產地中海沿岸歐洲。96 年面積 8396 公頃。屬狹義 Cole crops。<br><span class='status'><a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-97-四" title="國立中興大學 97 學年度 蔬菜學 第四題">蔬 97-四</a>、<a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-99-三" title="國立中興大學 99 學年度 蔬菜學 第三題">99-三</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Raphanus sativus</em></td><td>蘿蔔</td><td>radish</td><td>十字花科 Brassicaceae</td><td>地中海至西亞起源說，東亞有重要多樣化。96 年面積 3204 公頃。<br><span class='status'><a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-97-四" title="國立中興大學 97 學年度 蔬菜學 第四題">蔬 97-四</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Allium fistulosum</em></td><td>青蔥</td><td>bunching onion／Welsh onion</td><td>石蒜科 Amaryllidaceae（舊蔥科／百合科）</td><td>原產東亞。96 年面積 5226 公頃。依類型播種或分株。<br><span class='status'><a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-97-四" title="國立中興大學 97 學年度 蔬菜學 第四題">蔬 97-四</a>、<a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-113-一" title="國立中興大學 113 學年度 蔬菜學 第一題">113-一</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Cucumis sativus</em></td><td>胡瓜／小黃瓜</td><td>cucumber</td><td>葫蘆科 Cucurbitaceae</td><td>雙子葉。<br><span class='status'><a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-111-二" title="國立中興大學 111 學年度 蔬菜學 第二題">蔬 111-二</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Solanum melongena</em></td><td>茄子</td><td>eggplant</td><td>茄科 Solanaceae</td><td>雙子葉。<br><span class='status'><a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-111-二" title="國立中興大學 111 學年度 蔬菜學 第二題">蔬 111-二</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Brassica juncea</em></td><td>芥菜</td><td>mustard greens</td><td>十字花科 Brassicaceae</td><td>雙子葉。<br><span class='status'><a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-111-二" title="國立中興大學 111 學年度 蔬菜學 第二題">蔬 111-二</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Phaseolus vulgaris</em></td><td>菜豆</td><td>common bean</td><td>豆科 Fabaceae</td><td>雙子葉。<br><span class='status'><a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-111-二" title="國立中興大學 111 學年度 蔬菜學 第二題">蔬 111-二</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Coriandrum sativum</em></td><td>芫荽／香菜</td><td>coriander／cilantro</td><td>繖形科 Apiaceae</td><td>—<br><span class='status'><a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-113-一" title="國立中興大學 113 學年度 蔬菜學 第一題">蔬 113-一</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Solanum tuberosum</em></td><td>馬鈴薯</td><td>potato</td><td>茄科 Solanaceae</td><td>食用部位為地下莖塊莖。<br><span class='status'><a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-113-一" title="國立中興大學 113 學年度 蔬菜學 第一題">蔬 113-一</a>、<a class="qref" href="蔬菜學題庫_100-106.html#蔬菜學-103-五" title="國立中興大學 103 學年度 蔬菜學 第五題">103-五</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Momordica charantia</em></td><td>苦瓜</td><td>bitter gourd／bitter melon</td><td>葫蘆科 Cucurbitaceae</td><td>雌雄同株異花，多搭棚並整理側蔓。<br><span class='status'><a class="qref" href="蔬菜學題庫_100-106.html#蔬菜學-101-二" title="國立中興大學 101 學年度 蔬菜學 第二題">蔬 101-二</a>、<a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-113-一" title="國立中興大學 113 學年度 蔬菜學 第一題">113-一</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Pisum sativum</em></td><td>豌豆</td><td>pea</td><td>豆科 Fabaceae</td><td>—<br><span class='status'><a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-113-一" title="國立中興大學 113 學年度 蔬菜學 第一題">蔬 113-一</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Zingiber officinale</em></td><td>薑</td><td>ginger</td><td>薑科 Zingiberaceae</td><td>食用部為根莖，屬地下莖菜。用帶健康芽的種薑切塊繁殖，切口處理後種植。耐陰是相對較低光仍能維持正碳平衡，並非不需要光。<br><span class='status'><a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-99-一" title="國立中興大學 99 學年度 蔬菜學 第一題">蔬 99-一</a>、<a class="qref" href="蔬菜學題庫_100-106.html#蔬菜學-103-五" title="國立中興大學 103 學年度 蔬菜學 第五題">103-五</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Cucumis melo</em></td><td>甜瓜</td><td>melon／muskmelon</td><td>葫蘆科（本題以學名為主）</td><td>有單性或雄花與兩性花同株等型，依品種在子孫蔓選節位留果。<br><span class='status'><a class="qref" href="蔬菜學題庫_100-106.html#蔬菜學-101-二" title="國立中興大學 101 學年度 蔬菜學 第二題">蔬 101-二</a></span></td><td><span class="tag tag-v">蔬</span></td></tr>
+<tr><td><em>Rhododendron simsii</em></td><td>杜鵑</td><td>azalea</td><td>—</td><td>及園藝雜交群。喜酸。產區：北部陽明山、淡水等。<br><span class='status'><a class="qref" href="花卉學題庫_111-115.html#花卉學-114-二" title="國立中興大學 114 學年度 花卉學 第二題">花 114-二</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Camellia japonica</em></td><td>茶花</td><td>camellia</td><td>—</td><td>喜酸。產區：北部及中部較涼產區。<br><span class='status'><a class="qref" href="花卉學題庫_111-115.html#花卉學-114-二" title="國立中興大學 114 學年度 花卉學 第二題">花 114-二</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Hydrangea macrophylla</em></td><td>繡球花</td><td>hydrangea</td><td>—</td><td>喜酸。產區：陽明山、竹子湖及中海拔涼地。<br><span class='status'><a class="qref" href="花卉學題庫_111-115.html#花卉學-114-二" title="國立中興大學 114 學年度 花卉學 第二題">花 114-二</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Cymbidium sinense</em></td><td>報歲蘭</td><td>—</td><td>蘭科</td><td>供香花盆栽。原生蕙蘭。地生、複莖。<br><span class='status'><a class="qref" href="花卉學題庫_93-99.html#花卉學-96-二" title="國立中興大學 96 學年度 花卉學 第二題">花 96-二</a>、<a class="qref" href="花卉學題庫_111-115.html#花卉學-115-二" title="國立中興大學 115 學年度 花卉學 第二題">115-二</a>、<a class="qref" href="花卉學題庫_111-115.html#花卉學-114-四" title="國立中興大學 114 學年度 花卉學 第四題">114-四</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Cymbidium ensifolium</em></td><td>四季蘭</td><td>—</td><td>蘭科</td><td>供香花與多季開花。原生蕙蘭。<br><span class='status'><a class="qref" href="花卉學題庫_93-99.html#花卉學-96-二" title="國立中興大學 96 學年度 花卉學 第二題">花 96-二</a>、<a class="qref" href="花卉學題庫_111-115.html#花卉學-115-二" title="國立中興大學 115 學年度 花卉學 第二題">115-二</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Cymbidium floribundum</em></td><td>金稜邊</td><td>—</td><td>蘭科</td><td>供小型多花育種。原生蕙蘭。<br><span class='status'><a class="qref" href="花卉學題庫_93-99.html#花卉學-96-二" title="國立中興大學 96 學年度 花卉學 第二題">花 96-二</a>、<a class="qref" href="花卉學題庫_111-115.html#花卉學-115-二" title="國立中興大學 115 學年度 花卉學 第二題">115-二</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Phalaenopsis aphrodite（臺灣常作 subsp. formosana）</em></td><td>臺灣白花蝴蝶蘭</td><td>—</td><td>蘭科</td><td>供大白花親本。附生、單莖。商業材料須用合法種源及人工繁殖，不可取野生母株。<br><span class='status'><a class="qref" href="花卉學題庫_93-99.html#花卉學-96-二" title="國立中興大學 96 學年度 花卉學 第二題">花 96-二</a>、<a class="qref" href="花卉學題庫_111-115.html#花卉學-115-二" title="國立中興大學 115 學年度 花卉學 第二題">115-二</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Phalaenopsis equestris</em></td><td>姬蝴蝶蘭</td><td>—</td><td>蘭科</td><td>供多花小型育種。<br><span class='status'><a class="qref" href="花卉學題庫_93-99.html#花卉學-96-二" title="國立中興大學 96 學年度 花卉學 第二題">花 96-二</a>、<a class="qref" href="花卉學題庫_111-115.html#花卉學-115-二" title="國立中興大學 115 學年度 花卉學 第二題">115-二</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Eustoma grandiflorum</em></td><td>洋桔梗</td><td>lisianthus 等（題為學名）</td><td>—</td><td>1968 年首次引入臺灣。經濟量繁以播種為主。2008 年輸日 260 萬枝，約占日本進口 320 萬枝的 81%（歷史數字）。<br><span class='status'><a class="qref" href="花卉學題庫_100-106.html#花卉學-101-一" title="國立中興大學 101 學年度 花卉學 第一題">花 101-一</a>、<a class="qref" href="花卉學題庫_100-106.html#花卉學-101-八" title="國立中興大學 101 學年度 花卉學 第八題">101-八</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Lilium formosanum</em></td><td>臺灣百合</td><td>—</td><td>百合科</td><td>分布海岸至高山。具早熟與適應性，可作新鐵砲雜交、切花、盆花及復育。<br><span class='status'><a class="qref" href="花卉學題庫_93-99.html#花卉學-97-四" title="國立中興大學 97 學年度 花卉學 第四題">花 97-四</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Lilium longiflorum</em></td><td>鐵砲百合</td><td>—</td><td>百合科</td><td>臺灣東北、東部沿海及離島。供大白花與種球育種。<br><span class='status'><a class="qref" href="花卉學題庫_93-99.html#花卉學-97-四" title="國立中興大學 97 學年度 花卉學 第四題">花 97-四</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Lilium speciosum var. gloriosoides</em></td><td>艷紅鹿子百合</td><td>—</td><td>百合科</td><td>北部山區。具花形花色育種與保育價值，商業利用須合法繁殖、不可野採。<br><span class='status'><a class="qref" href="花卉學題庫_93-99.html#花卉學-97-四" title="國立中興大學 97 學年度 花卉學 第四題">花 97-四</a></span></td><td><span class="tag tag-l">花</span></td></tr>
+<tr><td><em>Rosa chinensis</em></td><td>中國薔薇（物種例）</td><td>—</td><td>薔薇科（本題以物種層級為主）</td><td>用來對照 species；栽培品種寫法如 Rosa ‘Peace’。<br><span class='status'><a class="qref" href="花卉學題庫_100-106.html#花卉學-103-六" title="國立中興大學 103 學年度 花卉學 第六題">花 103-六</a></span></td><td><span class="tag tag-l">花</span></td></tr>
 </tbody></table>
-<h3>網站有中英與科名、未寫完整雙名法者</h3>
-<p>蔬 103-五只要求英文名、科名與食用部位，解答沒有列出完整拉丁雙名。考試不要自行補學名，以免寫錯。</p>
+<h3 id="s2">網站有中英與科名、未寫完整雙名法者</h3>
+<p><a class="qref" href="蔬菜學題庫_100-106.html#蔬菜學-103-五" title="國立中興大學 103 學年度 蔬菜學 第五題">蔬 103-五</a>只要求英文名、科名與食用部位，解答沒有列出完整拉丁雙名。考試不要自行補學名，以免寫錯。</p>
 <table class="glossary"><thead><tr><th>中文</th><th>英文</th><th>科名</th><th>食用部位</th><th>科</th></tr></thead><tbody>
 <tr><td>芹菜</td><td>celery</td><td>繖形科</td><td>葉柄及葉</td><td><span class="tag tag-v">蔬</span></td></tr>
 <tr><td>根芥菜</td><td>root mustard</td><td>十字花科</td><td>肥大下胚軸／根</td><td><span class="tag tag-v">蔬</span></td></tr>
@@ -75,8 +74,8 @@
 <tr><td>蓮藕</td><td>lotus root</td><td>蓮科（舊睡蓮科）</td><td>根莖</td><td><span class="tag tag-v">蔬</span></td></tr>
 <tr><td>荸薺</td><td>water chestnut</td><td>莎草科</td><td>球莖</td><td><span class="tag tag-v">蔬</span></td></tr>
 </tbody></table>
-<p>蔬 115-二另考食用部位（無學名要求）：芹菜為葉柄及葉；抱子甘藍為短縮、膨大的腋芽小葉球；蘆筍為幼嫩新梢／嫩莖；牛蒡為肥大主根；蕪菁為肥大的下胚軸與主根（比例隨品種而異）。</p>
-<h3>Cole crops 變種（蔬 99-三）</h3>
+<p><a class="qref" href="蔬菜學題庫_111-115.html#蔬菜學-115-二" title="國立中興大學 115 學年度 蔬菜學 第二題">蔬 115-二</a>另考食用部位（無學名要求）：芹菜為葉柄及葉；抱子甘藍為短縮、膨大的腋芽小葉球；蘆筍為幼嫩新梢／嫩莖；牛蒡為肥大主根；蕪菁為肥大的下胚軸與主根（比例隨品種而異）。</p>
+<h3 id="s3">Cole crops 變種（<a class="qref" href="蔬菜學題庫_93-99.html#蔬菜學-99-三" title="國立中興大學 99 學年度 蔬菜學 第三題">蔬 99-三</a>）</h3>
 <p>Cole crops 通常指 <em>Brassica oleracea</em> 及其變種／栽培群，現行也可用相應 cultivar Group。須背：</p>
 <ul>
 <li>甘藍 var. <em>capitata</em></li>
@@ -87,36 +86,55 @@
 <li>羽衣甘藍 var. <em>acephala</em></li>
 <li>結球白菜 <em>B. rapa</em> <strong>不屬</strong>此狹義群。</li>
 </ul>
-<h3>蘭花生態、莖性與固碳型</h3>
+<h3 id="s4">蘭花生態、莖性與固碳型</h3>
 <ul>
 <li>生態：地生蘭（如蕙蘭 <em>Cymbidium</em>）、附生蘭（如蝴蝶蘭 <em>Phalaenopsis</em>）、岩生蘭（如部分石斛 <em>Dendrobium</em>）。</li>
 <li>莖性：單莖性主軸持續延長，如萬代蘭 <em>Vanda</em>、蝴蝶蘭；複莖性各生長軸有限、由根莖側芽更新，如嘉德麗亞蘭 <em>Cattleya</em>、文心蘭。</li>
 <li>交叉舉例：地生複莖蕙蘭、附生單莖蝴蝶蘭、附生複莖文心蘭。</li>
-<li>固碳（花 105-三，常見栽培群，不能只憑屬名一概而論）：文心蘭 C3；仙履蘭 C3；春石斛偏 C3／可具兼性 CAM；秋石斛 CAM；萬代蘭 CAM。同屬不同種、葉厚與水分環境會影響表現。C3 主要白天固定 CO₂；CAM 夜間 PEPC 固碳存蘋果酸，白天脫羧供 Calvin cycle。</li>
+<li>固碳（<a class="qref" href="花卉學題庫_100-106.html#花卉學-105-三" title="國立中興大學 105 學年度 花卉學 第三題">花 105-三</a>，常見栽培群，不能只憑屬名一概而論）：文心蘭 C3；仙履蘭 C3；春石斛偏 C3／可具兼性 CAM；秋石斛 CAM；萬代蘭 CAM。同屬不同種、葉厚與水分環境會影響表現。C3 主要白天固定 CO₂；CAM 夜間 PEPC 固碳存蘋果酸，白天脫羧供 Calvin cycle。</li>
 </ul>
-
 </div>
-<footer class="site">資料來源：本站《園藝考古題逐題教學詳解》與 <code>參考解答/編輯資料/全題詳解內容.json</code>。複習比較已拆成多個分頁，不取代原有逐題詳解。舊網址「三科複習比較.html」會導向總覽。</footer>
+<footer class="site">
+<h2 id="refs">聲明、著作權與參考資料</h2>
+<div class="disclaimer">
+<p><strong>免責聲明</strong>：本頁是個人整理的參考解答與學習筆記，<strong>不是任何學校或出題單位公布的標準答案</strong>，也未經校方或命題教師審閱。「配分重點」與作答架構是整理者的建議，不是閱卷標準。內容可能有誤或與教科書口徑不同；標示「補充（個人整理）」者表示網站原答案沒有、由整理者另外補上。正式應考請以教科書、課堂講義與原始文獻查證。</p>
+<p><strong>著作權</strong>：試題著作權屬原出題學校（國立中興大學）及命題教師所有；本站僅為個人學習、非營利目的整理並連結原卷，原卷 PDF 見儲存庫根目錄。如有權利人認為不宜公開，請來信，將儘速處理。解答文字為整理者撰寫。</p>
+<p><strong>聯絡／勘誤</strong>：<a href="mailto:jasonliao1126@gmail.com">jasonliao1126@gmail.com</a></p>
+</div>
+<h3>試題出處</h3>
+<ul>
+<li>國立中興大學 93–106、111–115 學年度碩士班招生考試試題（園藝學系甲組；果樹學、花卉學、蔬菜學；93、95、96 學年度另含園藝植物學）。原卷 PDF：<a href="../../541491416.pdf">93–106 學年度合訂本</a>；111–115 學年度：<a href="../../A111.pdf">A111</a>…<a href="../../A114.pdf">A114</a>（果樹學）、<a href="../../B111.pdf">B111</a>…<a href="../../B115.pdf">B115</a>（花卉學）、<a href="../../C111.pdf">C111</a>…<a href="../../C115.pdf">C115</a>（蔬菜學）。注意：A115.pdf 與花卉學 B115 內容相同，實為重複檔，<strong>缺 115 學年度果樹學原卷</strong>。各卷封面已核對為「國立中興大學…碩士班招生考試試題」。</li>
+<li>每題的「學年度、科目、題號」標在各題與各主題的出處列；本站用語「年」皆指學年度。</li>
+</ul>
+<h3>參考資料</h3>
+<ul>
+<li>本站《園藝考古題逐題教學詳解》與 <code>參考解答/編輯資料/全題詳解內容.json</code>（整理者個人彙整的解答，本頁多數內容來源）。</li>
+<li>學名核對：GBIF Secretariat. <em>GBIF Backbone Taxonomy</em>. <a href="https://www.gbif.org/">https://www.gbif.org/</a>，以 GBIF species/match API 於 2026-12-03 查詢；結果見「學名與分類」頁。POWO、IPNI 的線上查詢因網站防機器人驗證無法自動查詢，<strong>未使用</strong>，建議考前再人工用 POWO（<a href="https://powo.science.kew.org/">powo.science.kew.org</a>）複核。</li>
+<li>花種子壽命表：Purdue University, <em>Storing Leftover Garden Seed</em>. <a href="https://www.purdue.edu/hla/sites/yardandgarden/storing-leftover-garden-seed/">網址</a>（花卉學 93 學年度第一題解答所引用）。</li>
+<li>延伸閱讀（連結可開啟，僅供查證方向；本頁內容未逐句對照）：Wikipedia 條目 <a href="https://en.wikipedia.org/wiki/Ovary_(botany)">Ovary (botany)</a>、<a href="https://en.wikipedia.org/wiki/Hypanthium">Hypanthium</a>、<a href="https://en.wikipedia.org/wiki/Aril">Aril</a>、<a href="https://en.wikipedia.org/wiki/Drupe">Drupe</a>、<a href="https://en.wikipedia.org/wiki/Grafting">Grafting</a>、<a href="https://en.wikipedia.org/wiki/Vernalization">Vernalization</a>、<a href="https://en.wikipedia.org/wiki/Photoperiodism">Photoperiodism</a>、<a href="https://en.wikipedia.org/wiki/Abscisic_acid">Abscisic acid</a>、<a href="https://en.wikipedia.org/wiki/Stoma">Stoma</a>、<a href="https://en.wikipedia.org/wiki/Mulch">Mulch</a>、<a href="https://en.wikipedia.org/wiki/Plant_nutrition">Plant nutrition</a>、<a href="https://en.wikipedia.org/wiki/Climacteric_(botany)">Climacteric</a>、<a href="https://en.wikipedia.org/wiki/Apomixis">Apomixis</a>、<a href="https://en.wikipedia.org/wiki/Parthenocarpy">Parthenocarpy</a>。</li>
+<li>標準參考書（未逐句對照，建議考前以課本為準）：Taiz, L., Zeiger, E., Møller, I.M., Murphy, A. <em>Plant Physiology and Development</em>, 6th ed., Sinauer, 2015；Hartmann, H.T., Kester, D.E., Davies, F.T., Geneve, R.L. <em>Plant Propagation: Principles and Practices</em>, 8th ed., Pearson, 2011；Kader, A.A. (ed.) <em>Postharvest Technology of Horticultural Crops</em>, 3rd ed., UC ANR Publication 3311, 2002。</li>
+<li>沒有可查證文獻、單由整理者歸納的內容，一律視為「個人整理」。</li>
+</ul>
+</footer>
 </main>
-
 <script>
 (function(){
-  var inp=document.getElementById("qfilter");
-  var cnt=document.getElementById("qcount");
+  function openHash(){
+    var h=decodeURIComponent((location.hash||"").slice(1)); if(!h) return;
+    var el=document.getElementById(h); if(!el) return;
+    var p=el; while(p){ if(p.tagName==="DETAILS") p.open=true; p=p.parentElement; }
+    el.scrollIntoView();
+  }
+  window.addEventListener("hashchange",openHash); openHash();
+  var inp=document.getElementById("qfilter"), cnt=document.getElementById("qcount");
   function filter(){
     var q=(inp.value||"").trim().toLowerCase();
-    var rows=document.querySelectorAll("table.glossary tbody tr");
-    var show=0;
-    rows.forEach(function(tr){
-      var ok=!q || tr.textContent.toLowerCase().indexOf(q)!==-1;
-      tr.style.display=ok?"":"none";
-      if(ok) show++;
-    });
+    var rows=document.querySelectorAll("table.glossary tbody tr"), show=0;
+    rows.forEach(function(tr){var ok=!q||tr.textContent.toLowerCase().indexOf(q)!==-1;tr.style.display=ok?"":"none";if(ok)show++;});
     if(cnt) cnt.textContent=q?("顯示 "+show+" / "+rows.length+" 列"):("共 "+rows.length+" 列可搜尋");
   }
   if(inp){inp.addEventListener("input",filter);filter();}
 })();
 </script>
-
 </body>
 </html>
